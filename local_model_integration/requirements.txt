@@ -1,0 +1,32 @@
+# Universal Local Model Integration Requirements
+
+# Core dependencies
+requests>=2.31.0
+httpx>=0.25.0
+pydantic>=2.0.0
+
+# Provider-specific dependencies
+# HuggingFace Transformers
+transformers>=4.35.0
+torch>=2.1.0
+# Alternative: tensorflow>=2.14.0
+
+# Llama.cpp Python bindings
+llama-cpp-python>=0.2.0
+
+# Optional dependencies for specific providers
+# Ollama - no additional deps needed
+# vLLM - requires vllm server running
+# LM Studio - requires LM Studio app running  
+# Text Generation WebUI - requires oobabooga/text-generation-webui
+# LocalAI - requires LocalAI server running
+
+# For examples and testing
+streamlit>=1.28.0
+agno>=0.1.0
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
